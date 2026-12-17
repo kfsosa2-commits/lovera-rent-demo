@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es-DO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bandeja CRM | Lovera Rent Car</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="../logo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/app.css">
+</head>
+<body data-base="../">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="bar-app"><div class="wrap in">
+  <a href="../index.html" aria-label="Lovera Rent Car, inicio"><img src="../logo/logo-horizontal.svg" alt="Lovera Rent Car" width="212" height="48"></a>
+  <nav aria-label="Demo"><a class="link" href="../index.html">Web</a><a class="link" href="../admin/index.html">Panel</a><a class="link" href="../crm/index.html">CRM</a></nav>
+</div></header>
+<main id="contenido" class="wrap app-wrap">
+  <div class="app-h">
+    <div><p class="label kicker">Bandeja y CRM</p><h1 class="h2">Todo en <span class="accent">un solo lugar</span></h1></div>
+    <span class="tagdemo">Datos de ejemplo</span>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Secciones del CRM">
+    <button class="tab" role="tab" id="t-conv" aria-controls="p-conv" aria-selected="true">Conversaciones</button>
+    <button class="tab" role="tab" id="t-res" aria-controls="p-res" aria-selected="false" tabindex="-1">Reservas</button>
+    <button class="tab" role="tab" id="t-cli" aria-controls="p-cli" aria-selected="false" tabindex="-1">Clientes</button>
+  </div>
+  <section id="p-conv" role="tabpanel" aria-labelledby="t-conv"></section>
+  <section id="p-res" role="tabpanel" aria-labelledby="t-res" hidden></section>
+  <section id="p-cli" role="tabpanel" aria-labelledby="t-cli" hidden></section>
+</main>
+<script src="../js/store.js"></script>
+<script src="../js/crm.js"></script>
+</body>
+</html>

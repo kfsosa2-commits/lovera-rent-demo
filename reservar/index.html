@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es-DO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reservar | Lovera Rent Car</title>
+<meta name="description" content="Reserva tu vehículo con Lovera Rent Car: elige el modelo, las fechas y el lugar de entrega. Te confirmamos por WhatsApp.">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="../logo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/app.css">
+</head>
+<body data-base="../" class="tiene-barra">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="bar-app"><div class="wrap in">
+  <a href="../index.html" aria-label="Lovera Rent Car, inicio"><img src="../logo/logo-horizontal.svg" alt="Lovera Rent Car" width="212" height="48"></a>
+  <a class="link" href="../index.html">Volver al inicio</a>
+</div></header>
+<main id="contenido" class="wrap" style="padding-top:var(--s-7)">
+  <div id="vista-form">
+    <p class="label kicker">Reserva en línea</p>
+    <h1 class="h2" id="titulo-paso">Elige tu <span class="accent">vehículo</span></h1>
+    <p class="label paso-txt" id="paso-txt" aria-hidden="true"></p>
+    <ol class="pasos-bar" id="pasos-bar" aria-label="Progreso de la reserva"></ol>
+    <div class="rs-grid">
+      <div class="rs-mini" id="mini" aria-live="polite"></div>
+      <form id="rs-form" novalidate>
+        <section class="paso-panel" data-paso="0" aria-labelledby="p0">
+          <h2 class="h3" id="p0">1. Vehículo</h2>
+          <p class="muted">Todos con transmisión automática. Precios de ejemplo.</p>
+          <fieldset style="border:0;padding:0;margin:0"><legend class="sr-only">Vehículo</legend><div class="opts" id="opts"></div></fieldset>
+          <p class="err err-sum" id="e0" role="alert"></p>
+        </section>
+        <section class="paso-panel" data-paso="1" aria-labelledby="p1" hidden>
+          <h2 class="h3" id="p1">2. Fechas</h2>
+          <div class="form-g dos">
+            <div class="field"><label for="f-desde">Fecha de entrega</label><input class="input" type="date" id="f-desde" required></div>
+            <div class="field"><label for="f-hora-d">Hora de entrega</label><input class="input" type="time" id="f-hora-d" value="10:00" required></div>
+            <div class="field"><label for="f-hasta">Fecha de devolución</label><input class="input" type="date" id="f-hasta" required></div>
+            <div class="field"><label for="f-hora-h">Hora de devolución</label><input class="input" type="time" id="f-hora-h" value="10:00" required></div>
+          </div>
+          <p class="err err-sum" id="e1" role="alert"></p>
+        </section>
+        <section class="paso-panel" data-paso="2" aria-labelledby="p2" hidden>
+          <h2 class="h3" id="p2">3. Entrega y devolución</h2>
+          <div class="form-g">
+            <div class="field"><label for="f-lugar">Lugar de entrega</label><select class="select" id="f-lugar"></select></div>
+            <div class="field" id="w-otra" hidden><label for="f-otra">Dirección de entrega</label><input class="input" id="f-otra" placeholder="Calle, sector y ciudad" autocomplete="street-address"></div>
+            <label class="check"><input type="checkbox" id="f-mismo" checked> Devolver en el mismo lugar</label>
+            <div class="field" id="w-dev" hidden><label for="f-dev">Lugar de devolución</label><select class="select" id="f-dev"></select></div>
+            <div class="field" id="w-otra-d" hidden><label for="f-otra-d">Dirección de devolución</label><input class="input" id="f-otra-d" placeholder="Calle, sector y ciudad"></div>
+          </div>
+          <p class="err err-sum" id="e2" role="alert"></p>
+        </section>
+        <section class="paso-panel" data-paso="3" aria-labelledby="p3" hidden>
+          <h2 class="h3" id="p3">4. Tus datos</h2>
+          <p class="muted">Te confirmamos por WhatsApp.</p>
+          <div class="form-g">
+            <div class="field"><label for="f-nombre">Nombre completo</label><input class="input" id="f-nombre" autocomplete="name" required></div>
+            <div class="field"><label for="f-wa">WhatsApp</label><input class="input" id="f-wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="809 555 0100" required></div>
+            <div class="field"><label for="f-correo">Correo electrónico</label><input class="input" id="f-correo" type="email" autocomplete="email" required></div>
+          </div>
+          <p class="err err-sum" id="e3" role="alert"></p>
+        </section>
+        <section class="paso-panel" data-paso="4" aria-labelledby="p4" hidden>
+          <h2 class="h3" id="p4">5. Revisa y confirma</h2>
+          <p class="muted">Mira el resumen. Si todo está bien, confirma. Esta es una reserva de ejemplo y no se cobra nada.</p>
+          <div class="aviso" style="margin-top:var(--s-5)"><span class="tagdemo">Demo</span><span>Se guarda solo en este navegador y aparece en la bandeja CRM.</span></div>
+          <div class="rs-p5" id="resumen-5"></div>
+        </section>
+        <div class="acciones">
+          <button type="button" class="btn btn-sec" id="b-atras" hidden>Atrás</button>
+          <button type="button" class="btn btn-primario btn-lg" id="b-sig">Continuar</button>
+        </div>
+      </form>
+      <aside class="rs-resumen" aria-label="Resumen de la reserva"><div class="card" id="resumen"></div></aside>
+    </div>
+  </div>
+  <div id="vista-conf" class="conf" hidden tabindex="-1"></div>
+</main>
+<script src="../js/store.js"></script>
+<script src="../js/reservar.js"></script>
+<script src="../js/chat.js"></script>
+</body>
+</html>

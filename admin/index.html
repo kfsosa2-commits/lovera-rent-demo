@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es-DO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Panel del dueño | Lovera Rent Car</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="../logo/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/styles.css">
+<link rel="stylesheet" href="../css/app.css">
+</head>
+<body data-base="../">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="bar-app"><div class="wrap in">
+  <a href="../index.html" aria-label="Lovera Rent Car, inicio"><img src="../logo/logo-horizontal.svg" alt="Lovera Rent Car" width="212" height="48"></a>
+  <nav aria-label="Demo"><a class="link" href="../index.html">Web</a><a class="link" href="../admin/index.html">Panel</a><a class="link" href="../crm/index.html">CRM</a></nav>
+</div></header>
+<main id="contenido" class="wrap app-wrap">
+  <div class="app-h">
+    <div><p class="label kicker">Panel del dueño</p><h1 class="h2">Tu flota, <span class="accent">tus reglas</span></h1></div>
+    <div class="app-h-acc"><a class="btn btn-sec" href="../index.html#flota">Ver web pública</a><button class="btn btn-primario" id="a-nuevo" type="button">Agregar vehículo</button></div>
+  </div>
+  <div class="aviso" style="margin-bottom:var(--s-6)"><span class="tagdemo">Demo</span><span>Demo: los cambios se guardan solo en este navegador. Se reflejan en la web pública al instante. Los precios son de ejemplo.</span></div>
+  <div class="adm-lista" id="a-lista"></div>
+  <div style="margin-top:var(--s-8);padding-top:var(--s-6);border-top:1px solid var(--linea);display:flex;flex-wrap:wrap;gap:var(--s-4);align-items:center;justify-content:space-between">
+    <p class="nota" style="max-width:52ch">Restablecer demo borra tus cambios en la flota y también las reservas y conversaciones que hayas creado en esta prueba.</p>
+    <button class="btn btn-peligro" id="a-reset" type="button">Restablecer demo</button>
+  </div>
+</main>
+<script src="../js/store.js"></script>
+<script src="../js/admin.js"></script>
+</body>
+</html>
